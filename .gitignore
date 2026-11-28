@@ -1,0 +1,13 @@
+node_modules/
+data/*
+!data/.gitkeep
+.env
+.DS_Store
+*.log
+coverage/
+/workspace.xml
+.idea
+package.json
+package-lock.json
+.nvmrc
+.npmrc
